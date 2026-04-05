@@ -1,0 +1,29 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+38
+'Ingrese el precio base del artículo:'
+5
+1
+10
+PrecioBase
+6
+2
+3
+iva
+17
+PrecioBase * 0.13
+5
+total
+16
+PrecioBase + IVA
+4
+1
+52
+'El IVA es: ', IVA, ' y el precio total es: ', Total
+1

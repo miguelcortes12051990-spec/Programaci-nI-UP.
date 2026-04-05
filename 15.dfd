@@ -1,0 +1,29 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+38
+'Ingrese el valor total de la compra:'
+5
+1
+5
+total
+6
+2
+6
+ahorro
+12
+total * 0.15
+8
+pagoReal
+14
+total - ahorro
+4
+1
+68
+'El descuento es de: ', ahorro, ' y el total a pagar es: ', pagoReal
+1

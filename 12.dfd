@@ -1,0 +1,41 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+31
+'Ingrese la cantidad de niños:'
+5
+1
+5
+ninos
+4
+1
+31
+'Ingrese la cantidad de niñas:'
+5
+1
+5
+ninas
+6
+3
+5
+total
+13
+ninos + ninas
+8
+porNinos
+21
+(ninos / total) * 100
+8
+porNinas
+21
+(ninas / total) * 100
+4
+1
+78
+'El porcentaje de niños es: ', porNinos, '% y el de niñas es: ', porNinas, '%'
+1

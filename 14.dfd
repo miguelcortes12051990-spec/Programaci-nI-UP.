@@ -1,0 +1,29 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+32
+'Ingrese el costo del producto:'
+5
+1
+5
+costo
+6
+2
+5
+costo
+11
+precioVenta
+5
+Valor
+12
+costo * 1.30
+4
+1
+63
+'Para ganar el 30%, el precio de venta debe ser: ', precioVenta
+1

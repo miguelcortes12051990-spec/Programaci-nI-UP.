@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+44
+'Ingrese los sueldos de los tres empleados:'
+5
+1
+10
+s1, s2, s3
+6
+3
+3
+ns1
+9
+s1 * 1.10
+3
+ns2
+9
+s2 * 1.12
+3
+ns3
+9
+s3 * 1.15
+4
+1
+79
+'Nuevos sueldos: Empleado 1: ', ns1, ' Empleado 2: ', ns2, ' Empleado 3: ', ns3
+1

@@ -1,0 +1,25 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+60
+'Ingrese la cantidad de billetes de 100, 50, 20, 10, 5 y 1:'
+5
+1
+27
+b100, b50, b20, b10, b5, b1
+6
+1
+5
+total
+73
+(b100 * 100) + (b50 * 50) + (b20 * 20) + (b10 * 10) + (b5 * 5) + (b1 * 1)
+4
+1
+52
+'El dinero total que tienes es: ', total, ' dólares'
+1

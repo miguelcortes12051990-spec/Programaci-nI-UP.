@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+59
+'Ingrese las tres inversiones (Socio 1, Socio 2, Socio 3):'
+5
+1
+16
+inv1, inv2, inv3
+6
+3
+5
+total
+18
+inv1 + inv2 + inv3
+2
+p2
+20
+(inv1 / total) * 100
+2
+p3
+20
+(inv2 / total) * 100
+4
+1
+71
+'Porcentajes: Socio 1: ', p1, '% Socio 2: ', p2, '% Socio 3: ', p3, '%'
+1

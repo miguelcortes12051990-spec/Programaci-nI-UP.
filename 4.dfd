@@ -1,0 +1,39 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+21
+'Ingrese dos números'
+5
+1
+6
+N1, N2
+6
+3
+4
+suma
+7
+N1 + N2
+5
+resta
+7
+N1 - N2
+4
+mult
+7
+N1 * N2
+6
+1
+3
+div
+7
+N1 / N2
+4
+1
+65
+'Suma: ', Suma, ' Resta: ', Resta, ' Mult: ', Mult, ' Div: ', Div
+1

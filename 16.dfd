@@ -1,0 +1,37 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+33
+'Ingrese la base del rectángulo:'
+5
+1
+4
+base
+4
+1
+35
+'Ingrese la altura del rectángulo:'
+5
+1
+6
+altura
+6
+2
+4
+area
+13
+base * altura
+9
+perimetro
+19
+2 * (base + altura)
+4
+1
+55
+'El área es: ', area, ' y el perímetro es: ', perimetro
+1

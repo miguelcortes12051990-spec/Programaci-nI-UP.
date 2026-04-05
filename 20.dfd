@@ -1,0 +1,25 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+52
+'Ingrese los tiempos de Lunes, Miércoles y Viernes:'
+5
+1
+7
+L, M, V
+6
+1
+8
+Promedio
+15
+(L + M + V) / 3
+4
+1
+48
+'El tiempo promedio de la semana es: ', Promedio
+1

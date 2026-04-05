@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+44
+'Ingrese el presupuesto total del hospital:'
+5
+1
+16
+presupuestoTotal
+6
+3
+6
+gineco
+23
+presupuestoTotal * 0.40
+6
+trauma
+23
+presupuestoTotal * 0.30
+5
+pedia
+23
+presupuestoTotal * 0.30
+4
+1
+88
+'Asignaciones: Ginecología: ', gineco, ' Traumatología: ', trauma, ' Pediatría: ', pedia
+1

@@ -1,0 +1,41 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+25
+'Ingrese el sueldo base:'
+5
+1
+10
+sueldoBase
+4
+1
+37
+'Ingrese los montos de las 3 ventas:'
+5
+1
+10
+m1, m2, m3
+6
+3
+11
+totalventas
+12
+m1 + m2 + m3
+8
+comision
+18
+totalVentas * 0.10
+9
+pagoTotal
+21
+sueldoBase + comision
+4
+1
+74
+'Dinero por comisiones: ', comision, ' El total a recibir es: ', pagoTotal
+1

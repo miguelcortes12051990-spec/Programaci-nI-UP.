@@ -1,0 +1,33 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+37
+'Ingrese el valor del primer cateto:'
+5
+1
+1
+a
+4
+1
+38
+'Ingrese el valor del segundo cateto:'
+5
+1
+1
+b
+6
+1
+10
+hipotenusa
+23
+sqrt((a * a) + (b * b))
+4
+1
+32
+'La hipotenusa es: ', hipotenusa
+1

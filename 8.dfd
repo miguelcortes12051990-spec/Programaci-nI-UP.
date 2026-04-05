@@ -1,0 +1,25 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+32
+ 'Ingrese el peso en kilogramos'
+5
+1
+5
+kilos
+6
+1
+6
+libras
+14
+kilos *2.20462
+4
+1
+35
+  'El peso en libras es: ' , libras
+1

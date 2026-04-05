@@ -1,0 +1,29 @@
+ Dfd (c)
+1
+1
+1
+0
+0
+4
+1
+28
+'Ingrese el salario actual:'
+5
+1
+13
+salarioActual
+6
+2
+10
+incremento
+20
+salarioActual * 0.25
+12
+nuevoSalario
+26
+salarioActual + incremento
+4
+1
+59
+'El nuevo salario con el 25% de aumento es: ', nuevoSalario
+1
